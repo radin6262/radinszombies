@@ -1,0 +1,13 @@
+{
+  "itemGroup.radinszombies": "Example Mod Tab",
+  "block.radinszombies.example_block": "Example Block",
+  "item.radinszombies.example_item": "Example Item",
+
+  "radinszombies.configuration.title": "Radin's Zombies Configs",
+  "radinszombies.configuration.section.radinszombies.common.toml": "Radin's Zombies Configs",
+  "radinszombies.configuration.section.radinszombies.common.toml.title": "Radin's Zombies Configs",
+  "radinszombies.configuration.items": "Item List",
+  "radinszombies.configuration.logDirtBlock": "Log Dirt Block",
+  "radinszombies.configuration.magicNumberIntroduction": "Magic Number Text",
+  "radinszombies.configuration.magicNumber": "Magic Number"
+}
